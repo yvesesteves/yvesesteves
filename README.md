@@ -9,26 +9,7 @@
 
 ---
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img 
-          alt="GitHub Stats" 
-          height="200" 
-          src="https://github-readme-stats-sigma-five.vercel.app/api?username=yvesesteves&show_icons=true&theme=dark&include_all_commits=true&locale=pt-br" 
-        />
-      </td>
-      <td>
-        <img 
-          alt="Top Languages" 
-          height="200" 
-          src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yvesesteves&layout=compact&custom_title=Linguagens%20mais%20utilizadas:&theme=dark&hide_border=true" 
-        />
-      </td>
-    </tr>
-  </table>
-</div>
+
 
 
 ---
