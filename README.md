@@ -6,6 +6,7 @@
 - 📚 Currently pursuing Computer Science at the Federal University of Uberlândia  
 - 💻 IT Technician  
 - 📭 Contact me via email: [yves.yan@hotmail.com](mailto:yves.yan@hotmail.com)
+- 💼 Get to know more about me: [Portfolio](https://yves-portfolio-sepia.vercel.app/)
 
 ---
 
